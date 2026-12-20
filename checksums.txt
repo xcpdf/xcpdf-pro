@@ -1,0 +1,18 @@
+XCPDF Pro v0.2.2 - Checksums (MD5 / SHA-256)
+============================================
+
+File: xcpdf-pro_0.2.2_win-x64.zip
+MD5:     8c676982efa9f1b7ef204c420e900ac2
+SHA-256: 560dbd27c44faaaf70700ddaf34e3d5d8b5aefcd4eb09386dbab8ac26f55e4de
+
+File: xcpdf-pro_0.2.2_universal.dmg
+MD5:     fdf16a30eb79ed554d2bb7b48649efe7
+SHA-256: c7079d86c0d327052c0b23fe50b50dddbfa8fdc83d596f3a67e8cf2e406bb0a4
+
+File: xcpdf-pro_0.2.2-1_amd64.deb
+MD5:     784575e6d6c4a6d4174b5ddb3305cbf7
+SHA-256: e20413dc210eee5f401c65612b404406296d20b6454fa53d3f427649aa30e4a9
+
+File: xcpdf-pro_0.2.2-1_arm64.deb
+MD5:     21cc33c4304346422f48f6a8282c4bc7
+SHA-256: c7f6c2a41e3c52865c723e07f8dd81bfdee7ebea13c25533a2feb7cb2b02d74c
