@@ -53,6 +53,16 @@
 
 ---
 
+## 🌐 姊妹项目：离线PDF工具箱（网页版）
+
+要更轻量的方式？**离线PDF工具箱 V7.4** 是同一团队做的网页版，44 项 PDF 工具**纯离线运行在浏览器里**——免安装、零上传，Windows / Linux / macOS / 安卓 / iOS / 国产麒麟系统都能用，打开网页即用。
+
+> 两者各有所长：网页版胜在「免安装、全平台、即开即用」；专业版是原生桌面程序，胜在「性能更强、能原地编辑文字、超大文档更流畅」。
+
+👉 [离线PDF工具箱（网页版）](https://github.com/wallechfox/offline-pdf-tools)
+
+---
+
 ## 📦 下载与安装
 
 到 [Releases](https://github.com/xcpdf/xcpdf-pro/releases) 下载对应平台的安装包。
