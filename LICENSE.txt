@@ -1,0 +1,85 @@
+信创PDF工具箱（XCPDF）许可协议
+License for XCPDF PDF Toolbox
+
+Copyright (c) 2026 相声的技术备忘录. 保留所有权利。 / All rights reserved.
+版本 2.0 ｜ 2026-12-10
+Version 2.0 | 2026-12-10
+
+────────────────────────────────────────
+一、允许 / Permitted
+
+1. 本软件可免费下载、安装和使用，包括个人使用与单位内部日常使用。
+   The Software may be downloaded, installed and used free of charge, for personal use and for ordinary internal use within an organization.
+
+2. 原样转发、转载、镜像、分发本软件，无需事先申请，但须满足第二节条件。
+   The Software may be forwarded, reposted, mirrored and distributed as-is without prior permission, subject to the conditions in Section 2.
+
+二、分发条件 / Conditions for redistribution
+
+分发须同时满足以下全部条件：
+Redistribution is permitted only if all of the following are met:
+
+1. 文件完整、未经任何修改；
+   the files are complete and unmodified;
+
+2. 不收取任何费用，不与商业产品捆绑，不以本软件招揽付费服务。
+   no fee is charged, no bundling with commercial products, and no paid services are solicited by means of the Software.
+
+三、禁止 / Prohibited
+
+未经作者书面许可，不得：
+Without the Author's prior written permission, you may not:
+
+1. 破解、反编译、反汇编、逆向工程，或去除、绕过混淆与技术保护措施（法律允许的学习研究除外）；
+   crack, decompile, disassemble, reverse engineer, or remove or circumvent the obfuscation and technical protection measures (except study and research permitted by law);
+
+2. 修改本软件或制作衍生作品，包括但不限于改名、换皮、增删功能、替换界面；
+   modify the Software or create derivative works, including but not limited to renaming, reskinning, adding or removing features, or replacing the interface;
+
+3. 去除、遮挡、篡改版权声明、作者署名、版本标识或许可声明；
+   remove, obscure, or alter any copyright notice, attribution, version identifier, or license notice;
+
+4. 以自己或他人名义发布修改版，或声称本软件系自己原创；
+   publish any modified version under your own or another's name, or claim the Software as your own work;
+
+5. 销售、出租、捆绑收费，或以其提供收费服务、计入商业交付物；
+   sell, rent, bundle for a fee, provide paid services with it, or include it in a commercial deliverable;
+
+6. 用于训练机器学习模型、构建竞争性产品或自动生成同类工具。
+   use it to train machine learning models, build a competing product, or automatically generate similar tools.
+
+四、第三方组件 / Third-party components
+
+随附的 PDFium（BSD 3-Clause）、思源宋体 Source Han Serif（SIL OFL 1.1）、FreeType、ICU、libpng、zlib、libjpeg-turbo、HarfBuzz 等遵循各自许可，不受本协议约束，版权归各自作者；界面基于 Slint（Slint Royalty-free 2.0）。
+Bundled components — PDFium (BSD 3-Clause), Source Han Serif (SIL OFL 1.1), FreeType, ICU, libpng, zlib, libjpeg-turbo, HarfBuzz, etc. — remain under their respective licenses, are not governed by this Agreement, and are copyrighted by their respective authors. The user interface is built on Slint (Slint Royalty-free 2.0).
+
+完整许可文本见安装目录 licenses/ 文件夹。
+Full license texts are provided in the licenses/ folder of the installation directory.
+
+五、免责 / Disclaimer
+
+本软件按“现状”提供，不附带任何明示或默示的保证。因使用或无法使用本软件造成的损失，由使用者自行承担。软件完全离线运行，不收集、不上传任何数据。
+The Software is provided "AS IS", without any express or implied warranty. You assume all risk and liability arising from its use or inability to use it. The Software runs entirely offline and collects or uploads no data.
+
+六、商业使用 / Commercial use
+
+将本软件用于转售、出租、捆绑收费或商业交付，须与作者另行签订书面协议。
+Selling, renting, bundling for a fee, providing paid services with the Software, or incorporating it into a commercial deliverable requires a separate written agreement with the Author.
+
+七、其他 / Miscellaneous
+
+1. 本协议适用中华人民共和国法律。
+   This Agreement is governed by the laws of the People's Republic of China.
+
+2. 作者可随新版本更新本协议；更新后的协议随新版本发布，继续使用新版本视为接受。
+   The Author may update this Agreement with new versions; the updated Agreement is published with the new version, and continued use of the new version constitutes acceptance.
+
+3. 违反本协议的，授权自动终止。
+   Any violation of this Agreement automatically terminates the license granted hereunder.
+
+4. 本协议不是开源许可。
+   This is not an open-source license.
+
+────────────────────────────────────────
+联系方式 / Contact：wallech@foxmail.com ｜ 公众号「相声的技术备忘录」
+Contact: wallech@foxmail.com | WeChat Official Account “相声的技术备忘录”
