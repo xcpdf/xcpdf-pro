@@ -74,7 +74,7 @@
 | Linux amd64（海光 / 兆芯 / Intel / AMD） | [`xcpdf-pro_0.2.3-1_amd64.deb`](xcpdf-pro_0.2.3-1_amd64.deb) |
 | Linux arm64（飞腾 / 鲲鹏 920） | [`xcpdf-pro_0.2.3-1_arm64.deb`](xcpdf-pro_0.2.3-1_arm64.deb) |
 
-> 下载后可用 [`checksums.txt`](checksums.txt) 里的 SHA-256 校验完整性；历史版本见 [Releases](https://github.com/xcpdf/xcpdf-pro/releases)。
+> 每个安装包旁都有一个同名 `.sha256` 文件（内含 SHA-256 校验值），下载后运行 `sha256sum -c xcpdf-pro_xxx.sha256` 校验完整性；历史版本见 [Releases](https://github.com/xcpdf/xcpdf-pro/releases)。
 
 **Windows**
 1. 下载 `xcpdf-pro_0.2.2_win-x64.zip`
