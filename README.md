@@ -2,7 +2,7 @@
 
 用 **Rust** 从零重写的原生 PDF 桌面软件——既是专业的 PDF 阅读器，也是专业的 PDF 工具箱。**免费、离线、安全**，面向国产信创系统（麒麟、统信 UOS 等），同时支持 Windows 与 macOS。
 
-> 当前版本：v0.2.2 ｜ 界面：Slint ｜ PDF 引擎：PDFium ｜ 完全离线，文件不上传、不联网
+> 当前版本：v0.2.3 ｜ 界面：Slint ｜ PDF 引擎：PDFium ｜ 完全离线，文件不上传、不联网
 
 ---
 
@@ -65,14 +65,14 @@
 
 ## 📦 下载与安装
 
-最新版安装包直接放在**本仓库根目录**，点文件名即可下载（当前 v0.2.2）：
+最新版安装包直接放在**本仓库根目录**，点文件名即可下载（当前 v0.2.3）：
 
 | 平台 | 文件 |
 |---|---|
 | Windows x64 | [`xcpdf-pro_0.2.2_win-x64.zip`](xcpdf-pro_0.2.2_win-x64.zip) |
 | macOS（Apple Silicon + Intel） | [`xcpdf-pro_0.2.2_universal.dmg`](xcpdf-pro_0.2.2_universal.dmg) |
-| Linux amd64（海光 / 兆芯 / Intel / AMD） | [`xcpdf-pro_0.2.2-1_amd64.deb`](xcpdf-pro_0.2.2-1_amd64.deb) |
-| Linux arm64（飞腾 / 鲲鹏 920） | [`xcpdf-pro_0.2.2-1_arm64.deb`](xcpdf-pro_0.2.2-1_arm64.deb) |
+| Linux amd64（海光 / 兆芯 / Intel / AMD） | [`xcpdf-pro_0.2.3-1_amd64.deb`](xcpdf-pro_0.2.3-1_amd64.deb) |
+| Linux arm64（飞腾 / 鲲鹏 920） | [`xcpdf-pro_0.2.3-1_arm64.deb`](xcpdf-pro_0.2.3-1_arm64.deb) |
 
 > 下载后可用 [`checksums.txt`](checksums.txt) 里的 SHA-256 校验完整性；历史版本见 [Releases](https://github.com/xcpdf/xcpdf-pro/releases)。
 
@@ -83,11 +83,11 @@
 
 **Linux（麒麟 / 统信 UOS）**
 ```bash
-sudo apt install ./xcpdf-pro_0.2.2-1_amd64.deb   # 或 arm64 包
+sudo apt install ./xcpdf-pro_0.2.3-1_amd64.deb   # 或 arm64 包
 ```
 装好后在应用程序菜单找到「信创PDF工具箱」启动；也可命令行 `xcpdf-pro <PDF文件>`。
 
-> 装不上时：`sudo dpkg -i xcpdf-pro_0.2.2-1_<架构>.deb`；无管理员权限可用 `dpkg-deb -x` 解压到用户目录直接运行。
+> 装不上时：`sudo dpkg -i xcpdf-pro_0.2.3-1_<架构>.deb`；无管理员权限可用 `dpkg-deb -x` 解压到用户目录直接运行。
 
 **macOS**
 1. 下载 `xcpdf-pro_0.2.2_universal.dmg`
